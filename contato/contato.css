@@ -1,0 +1,206 @@
+:root {
+    --bg-dark: #050505;
+    --card-bg: #0a0a0a;
+    --border-color: #1a1a1a;
+    --text-gray: #777;
+    --accent: #ffffff;
+}
+
+/* Reset Global para Fluidez */
+* { 
+    margin: 0; 
+    padding: 0; 
+    box-sizing: border-box; 
+    font-family: 'Inter', sans-serif; 
+    -webkit-font-smoothing: antialiased;
+}
+
+body { 
+    background: var(--bg-dark); 
+    color: #fff; 
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+/* Navegação Superior */
+.nav-simple {
+    padding: 30px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.btn-back { 
+    color: var(--text-gray); 
+    text-decoration: none; 
+    font-size: 0.7rem; 
+    letter-spacing: 2px; 
+    transition: 0.3s;
+}
+
+.btn-back:hover { color: #fff; }
+
+.logo-text { 
+    font-weight: 200; 
+    letter-spacing: 6px; 
+    font-size: 0.9rem; 
+}
+
+/* Wrapper Principal Fluido */
+.contato-wrapper { 
+    display: flex; 
+    min-height: calc(100vh - 85px); 
+    width: 100%;
+}
+
+/* Lado Esquerdo (Informações) */
+.info-side {
+    flex: 1;
+    padding: 80px;
+    display: flex;
+    align-items: center;
+    background: linear-gradient(135deg, #080808 0%, #050505 100%);
+}
+
+.info-content span { 
+    color: var(--text-gray); 
+    text-transform: uppercase; 
+    letter-spacing: 4px; 
+    font-size: 0.75rem; 
+}
+
+.info-content h1 { 
+    font-size: clamp(2rem, 5vw, 3.5rem); 
+    font-weight: 100; 
+    margin: 20px 0; 
+    line-height: 1.1; 
+    letter-spacing: -1px;
+}
+
+.info-content p { 
+    color: var(--text-gray); 
+    max-width: 450px; 
+    line-height: 1.7; 
+    margin-bottom: 60px;
+    font-size: 1rem;
+}
+
+.contact-channels { 
+    display: grid; 
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); 
+    gap: 40px; 
+}
+
+.channel strong { 
+    display: block; 
+    font-size: 0.65rem; 
+    letter-spacing: 2px; 
+    color: #555; 
+    margin-bottom: 12px;
+    text-transform: uppercase;
+}
+
+.channel p { 
+    color: #fff; 
+    font-size: 1rem; 
+    font-weight: 300;
+}
+
+/* Lado Direito (Formulário) */
+.form-side {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-left: 1px solid var(--border-color);
+    background-color: var(--bg-dark);
+}
+
+.form-container { 
+    width: 100%; 
+    max-width: 480px; 
+    padding: 60px; 
+}
+
+/* Estilização dos Grupos de Input */
+.input-row { 
+    margin-bottom: 35px; 
+    position: relative;
+}
+
+.input-row label { 
+    display: block; 
+    font-size: 0.65rem; 
+    text-transform: uppercase; 
+    color: var(--text-gray); 
+    margin-bottom: 8px; 
+    letter-spacing: 2px; 
+}
+
+/* Correção de Visibilidade e Estética do SELECT, INPUT e TEXTAREA */
+.input-row input, 
+.input-row select, 
+.input-row textarea {
+    width: 100%;
+    background-color: transparent !important;
+    border: none;
+    border-bottom: 1px solid #222;
+    border-radius: 0; /* Remove arredondamento indesejado */
+    padding: 12px 0;
+    color: #fff !important;
+    outline: none;
+    font-size: 1rem;
+    transition: all 0.4s ease;
+    appearance: none; /* Remove estilo nativo do Windows/Chrome */
+    -webkit-appearance: none;
+}
+
+/* Ajuste específico para o SELECT (Fundo das opções) */
+.input-row select {
+    cursor: pointer;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' fill='white' viewBox='0 0 16 16'%3E%3Cpath d='M7.247 11.14 2.451 5.658C1.885 5.013 2.345 4 3.204 4h9.592a1 1 0 0 1 .753 1.659l-4.796 5.48a1 1 0 0 1-1.506 0z'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: calc(100% - 5px) center;
+}
+
+/* Força o fundo escuro nas opções do dropdown */
+.input-row select option {
+    background-color: #111;
+    color: #fff;
+}
+
+.input-row input:focus, 
+.input-row select:focus, 
+.input-row textarea:focus { 
+    border-bottom-color: #fff; 
+}
+
+/* Estilização do Botão de Envio */
+.btn-submit {
+    width: 100%;
+    padding: 22px;
+    background: #fff;
+    color: #000;
+    border: 1px solid #fff;
+    border-radius: 0;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-size: 0.8rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 10px;
+}
+
+.btn-submit:hover { 
+    background: transparent; 
+    color: #fff;
+}
+
+/* Responsividade Fluida */
+@media (max-width: 1024px) {
+    .contato-wrapper { flex-direction: column; }
+    .form-side { border-left: none; border-top: 1px solid var(--border-color); }
+    .info-side, .form-container { padding: 60px 40px; }
+}

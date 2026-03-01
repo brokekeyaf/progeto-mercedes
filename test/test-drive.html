@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agendar Test Drive | Mercedes-Benz</title>
+    <link rel="stylesheet" href="test-drive.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;300;400;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="nav-back">
+        <a href="../index.html">← VOLTAR PARA HOME</a>
+    </nav>
+
+    <main class="td-container">
+        <section class="td-visual">
+            <div class="visual-content">
+                <span>The Best or Nothing</span>
+                <h1>A EMOÇÃO DE DIRIGIR UM ÍCONE.</h1>
+                <p>Escolha o modelo dos seus sonhos e sinta a engenharia que define o futuro da mobilidade.</p>
+            </div>
+            <div class="visual-image">
+                <img src="../assets/images/amg-side.jpg" alt="Mercedes AMG">
+            </div>
+        </section>
+
+        <section class="td-form-section">
+            <div class="form-card">
+                <h2>SOLICITAR AGENDAMENTO</h2>
+                <form id="main-td-form">
+                    <div class="input-box">
+                        <label>Nome Completo</label>
+                        <input type="text" placeholder="Ex: Gabriel Silva" required>
+                    </div>
+
+                    <div class="input-box">
+                        <label>E-mail</label>
+                        <input type="email" placeholder="nome@exemplo.com" required>
+                    </div>
+
+                    <div class="input-box">
+                        <label>Modelo de Interesse</label>
+                        <select required>
+                            <option value="" disabled selected>Selecione um veículo</option>
+                            <option value="amg-gt">AMG GT Coupé</option>
+                            <option value="eqs">Mercedes EQS</option>
+                            <option value="classe-g">Classe G 63 AMG</option>
+                            <option value="classe-c">Classe C Sedan</option>
+                        </select>
+                    </div>
+
+                    <div class="input-box">
+                        <label>Concessionária / Cidade</label>
+                        <input type="text" placeholder="Sua região" required>
+                    </div>
+
+                    <button type="submit" class="btn-confirm">Confirmar Interesse</button>
+                </form>
+                <p class="disclaimer">Ao enviar, você concorda com nossos termos de privacidade e processamento de dados.</p>
+            </div>
+        </section>
+    </main>
+
+    <script src="test-drive.js"></script>
+</body>
+</html>

@@ -1,0 +1,81 @@
+:root {
+    --bg: #050505;
+    --border: #222;
+    --accent: #ffffff;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', sans-serif; }
+
+body { background: var(--bg); color: #fff; overflow: hidden; }
+
+/* Navbar */
+.config-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 60px;
+    border-bottom: 1px solid var(--border);
+}
+
+.back-link { color: #666; text-decoration: none; font-size: 0.7rem; letter-spacing: 2px; }
+.logo { font-weight: 200; letter-spacing: 5px; }
+.step-indicator { font-size: 0.7rem; color: #888; }
+
+/* Layout */
+.config-container { display: flex; height: calc(100vh - 85px); }
+
+/* Seção de Preview */
+.preview-section {
+    flex: 2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: radial-gradient(circle at center, #111, #000);
+}
+
+#main-car-view {
+    width: 85%;
+    filter: drop-shadow(0 30px 60px rgba(0,0,0,0.8));
+    transition: transform 0.5s ease;
+}
+
+.view-controls { margin-top: 40px; display: flex; gap: 20px; }
+.view-controls button {
+    background: transparent; border: 1px solid var(--border);
+    color: #fff; padding: 10px 30px; cursor: pointer; font-size: 0.7rem;
+}
+.view-controls button.active { border-color: #fff; }
+
+/* Painel de Opções */
+.customization-panel {
+    flex: 1;
+    border-left: 1px solid var(--border);
+    padding: 60px;
+    display: flex;
+    flex-direction: column;
+}
+
+.panel-header h1 { font-size: 2rem; font-weight: 100; margin-bottom: 15px; }
+.panel-header p { color: #666; font-size: 0.9rem; margin-bottom: 40px; }
+
+.options-group { margin-bottom: 50px; }
+.options-group h3 { font-size: 0.8rem; letter-spacing: 2px; text-transform: uppercase; margin-bottom: 20px; color: #888; }
+
+.swatch-container { display: flex; gap: 15px; margin-bottom: 15px; }
+.swatch { width: 40px; height: 40px; border-radius: 50%; cursor: pointer; border: 2px solid transparent; transition: 0.3s; }
+.swatch.active { border-color: #fff; transform: scale(1.1); }
+
+.wheel-selector { display: flex; flex-direction: column; gap: 10px; }
+.wheel-option {
+    padding: 15px; border: 1px solid var(--border); cursor: pointer; font-size: 0.8rem; transition: 0.3s;
+}
+.wheel-option.active { border-color: #fff; background: #111; }
+
+.summary-footer { margin-top: auto; padding-top: 40px; border-top: 1px solid var(--border); }
+.total-price span { color: #666; font-size: 0.7rem; text-transform: uppercase; }
+.total-price h2 { font-size: 2rem; font-weight: 400; margin: 5px 0 30px; }
+
+.btn-next {
+    width: 100%; padding: 20px; background: #fff; border: none; font-weight: bold; cursor: pointer; text-transform: uppercase;
+}

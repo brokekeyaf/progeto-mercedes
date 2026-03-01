@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modelos | Mercedes-Benz</title>
+    <link rel="stylesheet" href="modelo.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;300;900&display=swap" rel="stylesheet">
+</head>
+<body class="models-page">
+
+    <nav class="navbar-premium">
+        <div class="logo">MERCEDES-BENZ</div>
+        <div class="nav-actions">
+            <a href="../index.html" class="btn-inicio">Início</a>
+        </div>
+    </nav>
+
+    <main class="slider-container">
+        <section class="model-slide active" data-index="0">
+            <div class="bg-text">AMG</div>
+            <div class="content-wrapper">
+                <div class="model-info">
+                    <span>Performance</span>
+                    <h1>AMG GT COUPÉ</h1>
+                    <p>Onde a pista encontra a estrada.</p>
+                    <button class="btn-config">Configurar</button>
+                </div>
+                <div class="model-image">
+                    <img src="../assets/images/amg.png" alt="Mercedes AMG GT">
+                </div>
+            </div>
+        </section>
+
+        <section class="model-slide" data-index="1">
+            <div class="bg-text">EQS</div>
+            <div class="content-wrapper">
+                <div class="model-info">
+                    <span>Elétrico</span>
+                    <h1>MERCEDES EQS</h1>
+                    <p>A nova era do luxo sustentável.</p>
+                    <button class="btn-config">Configurar</button>
+                </div>
+                <div class="model-image">
+                    <img src="../assets/images/eqs.png" alt="Mercedes EQS">
+                </div>
+            </div>
+        </section>
+
+        <div class="slider-controls">
+            <button id="prev" class="ctrl-btn">←</button>
+            <span class="counter">01 / 02</span>
+            <button id="next" class="ctrl-btn">→</button>
+        </div>
+    </main>
+
+    <script src="modelo.js"></script>
+</body>
+</html>

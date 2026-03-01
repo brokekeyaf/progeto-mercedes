@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Configurador Profissional | Mercedes-Benz</title>
+    <link rel="stylesheet" href="configurador.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="config-nav">
+        <a href="../index.html" class="back-link">← VOLTAR</a>
+        <div class="logo">MERCEDES-BENZ</div>
+        <div class="step-indicator">PASSO 01/03: EXTERIOR</div>
+    </nav>
+
+    <main class="config-container">
+        <section class="preview-section">
+            <div class="canvas-container">
+                <img src="../assets/images/amg-silver.png" id="main-car-view" alt="Mercedes Configurator">
+            </div>
+            <div class="view-controls">
+                <button class="active">360°</button>
+                <button>DETALHES</button>
+            </div>
+        </section>
+
+        <section class="customization-panel">
+            <div class="panel-header">
+                <h1>Personalize seu AMG GT</h1>
+                <p>Selecione as cores e acabamentos que definem sua identidade.</p>
+            </div>
+
+            <div class="options-group">
+                <h3>Cor da Pintura</h3>
+                <div class="swatch-container">
+                    <div class="swatch active" data-img="../assets/images/amg-silver.png" data-color="Prata Iridium" style="background: #C0C0C0;"></div>
+                    <div class="swatch" data-img="../assets/images/amg-black.png" data-color="Preto Obsidiana" style="background: #000;"></div>
+                    <div class="swatch" data-img="../assets/images/amg-blue.png" data-color="Azul Spectral" style="background: #002366;"></div>
+                </div>
+                <span id="color-name">Cor Selecionada: <strong>Prata Iridium</strong></span>
+            </div>
+
+            <div class="options-group">
+                <h3>Rodas</h3>
+                <div class="wheel-selector">
+                    <div class="wheel-option active" data-price="0">AMG 5 Raios 20"</div>
+                    <div class="wheel-option" data-price="15000">Forjadas Cross-Spoke 21" (+R$ 15.000)</div>
+                </div>
+            </div>
+
+            <div class="summary-footer">
+                <div class="total-price">
+                    <span>Total Estimado</span>
+                    <h2 id="final-price">R$ 1.250.000</h2>
+                </div>
+                <button class="btn-next">Próximo Passo: Interior</button>
+            </div>
+        </section>
+    </main>
+
+    <script src="configurador.js"></script>
+</body>
+</html>

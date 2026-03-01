@@ -1,0 +1,166 @@
+/* RESET GERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background-color: #000;
+    color: #fff;
+    overflow: hidden; /* Trava o scroll para o carrossel */
+}
+
+/* NAVBAR - CAMADA 1000 */
+.navbar-premium {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 40px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1000;
+    background: linear-gradient(to bottom, rgba(0,0,0,0.8), transparent);
+}
+
+.logo {
+    letter-spacing: 8px;
+    font-weight: 200;
+    font-size: 0.9rem;
+}
+
+.btn-inicio {
+    color: #ffffff !important; /* Força branco sempre */
+    text-decoration: none !important;
+    text-transform: uppercase;
+    font-size: 0.7rem;
+    letter-spacing: 3px;
+    padding: 10px 25px;
+    border: 1px solid rgba(255,255,255,0.3);
+    transition: 0.3s ease;
+}
+
+.btn-inicio:hover {
+    background: #fff;
+    color: #000 !important;
+}
+
+/* SLIDER - CAMADA BASE */
+.slider-container {
+    position: relative;
+    height: 100vh;
+    width: 100vw;
+}
+
+.model-slide {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 1s ease, visibility 1s;
+}
+
+.model-slide.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* TEXTO GIGANTE DE FUNDO - CAMADA 1 */
+.bg-text {
+    position: absolute;
+    z-index: 1;
+    font-size: 22vw;
+    font-weight: 900;
+    color: rgba(255,255,255,0.03);
+    user-select: none;
+}
+
+/* CONTEÚDO CENTRAL - CAMADA 2 */
+.content-wrapper {
+    display: flex;
+    align-items: center;
+    width: 85%;
+    z-index: 2;
+}
+
+.model-info {
+    flex: 1;
+    padding-right: 50px;
+}
+
+.model-info span {
+    color: #666;
+    text-transform: uppercase;
+    letter-spacing: 5px;
+    font-size: 0.8rem;
+}
+
+.model-info h1 {
+    font-size: 4.5rem;
+    font-weight: 100;
+    margin: 20px 0;
+    line-height: 1;
+}
+
+.btn-config {
+    background: transparent;
+    border: 1px solid #fff;
+    color: #fff;
+    padding: 15px 40px;
+    cursor: pointer;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-top: 30px;
+    transition: 0.3s;
+}
+
+.btn-config:hover { background: #fff; color: #000; }
+
+.model-image {
+    flex: 1.5;
+    transition: transform 1.2s cubic-bezier(0.16, 1, 0.3, 1);
+    transform: translateX(100px);
+}
+
+.active .model-image { transform: translateX(0); }
+
+.model-image img {
+    width: 100%;
+    filter: drop-shadow(0 20px 50px rgba(0,0,0,0.9));
+}
+
+/* CONTROLES - CAMADA 100 */
+.slider-controls {
+    position: absolute;
+    bottom: 50px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    z-index: 100;
+}
+
+.ctrl-btn {
+    background: none;
+    border: none;
+    color: #fff;
+    font-size: 1.5rem;
+    cursor: pointer;
+    opacity: 0.4;
+    transition: 0.3s;
+}
+
+.ctrl-btn:hover { opacity: 1; }
+
+.counter {
+    font-weight: 200;
+    letter-spacing: 4px;
+    font-size: 0.9rem;
+}

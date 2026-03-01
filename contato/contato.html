@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato & Suporte | Mercedes-Benz</title>
+    <link rel="stylesheet" href="contato.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="nav-simple">
+        <a href="../index.html" class="btn-back">← VOLTAR</a>
+        <span class="logo-text">MERCEDES-BENZ</span>
+    </nav>
+
+    <main class="contato-wrapper">
+        <section class="info-side">
+            <div class="info-content">
+                <span>Atendimento Exclusivo</span>
+                <h1>COMO PODEMOS AJUDAR?</h1>
+                <p>Nossa equipe de especialistas está à disposição para oferecer suporte personalizado sobre veículos, serviços e tecnologia.</p>
+                
+                <div class="contact-channels">
+                    <div class="channel">
+                        <strong>WHATSAPP CONCIERGE</strong>
+                        <p>+55 (11) 99999-9999</p>
+                    </div>
+                    <div class="channel">
+                        <strong>ASSISTÊNCIA 24H</strong>
+                        <p>0800 970 9090</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="form-side">
+            <div class="form-container">
+                <form id="contactForm">
+                    <div class="input-row">
+                        <label>Assunto</label>
+                        <select required>
+                            <option value="">Selecione um tópico</option>
+                            <option>Informações sobre Modelos</option>
+                            <option>Pós-Venda e Serviços</option>
+                            <option>Seja um concessionário</option>
+                            <option>Outros</option>
+                        </select>
+                    </div>
+
+                    <div class="input-row">
+                        <label>Nome Completo</label>
+                        <input type="text" placeholder="Seu nome" required>
+                    </div>
+
+                    <div class="input-row">
+                        <label>Mensagem</label>
+                        <textarea rows="5" placeholder="Como podemos auxiliar você hoje?" required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-submit">Enviar Mensagem</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <script src="contato.js"></script>
+</body>
+</html>
